@@ -132,7 +132,7 @@
       <div><div class="dot" style="background:#aa44ff"></div> escuridão</div>
       <div><div class="dot" style="background:#ff8844"></div> paredes somem</div>
     </div>
-    <button id="btn-start">JOGAR</button>
+    <button type="button" id="btn-start">JOGAR</button>
   </div>
 </div>
 
@@ -334,7 +334,7 @@ function die() {
     <h2>FIM DE JOGO</h2>
     <div class="score-big">${score}</div>
     <p>Recorde: ${highScore}<br><br>Setas ou WASD para mover<br>Colete os power-ups!</p>
-    <button id="btn-start">JOGAR NOVAMENTE</button>
+    <button type="button" id="btn-start">JOGAR NOVAMENTE</button>
   `;
   oh.style.display = 'flex';
   document.getElementById('btn-start').addEventListener('click', startGame);
